@@ -88,11 +88,22 @@ public class PlayerMovement : MonoBehaviour
     }
 
     // Detectar si toca el suelo
-    void OnCollisionEnter2D(Collision2D other)
+    // Solo cuenta como suelo si lo que toca está DEBAJO (no una pared de lado)
+    void OnCollisionEnter2D(Collision2D other) { ComprobarSuelo(other); }
+    void OnCollisionStay2D(Collision2D other)  { ComprobarSuelo(other); }
+
+    void ComprobarSuelo(Collision2D other)
     {
-        onGround = true;
-        canDoubleJump = true; // al tocar el suelo recupera el doble salto
-        doubleJumping = false;
+        foreach (ContactPoint2D contacto in other.contacts)
+        {
+            if (contacto.normal.y > 0.5f) // la superficie mira hacia arriba
+            {
+                onGround = true;
+                canDoubleJump = true; // al tocar el suelo recupera el doble salto
+                doubleJumping = false;
+                return;
+            }
+        }
     }
 
     void OnCollisionExit2D(Collision2D other) { onGround = false; }
