@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3302152246776923470}
   - component: {fileID: 5922373644191720752}
   - component: {fileID: 4072302709941666838}
+  - component: {fileID: 6168451088601212507}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -196,3 +197,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 5
   jumpForce: 8
+--- !u!114 &6168451088601212507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2029657524554184477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eaab526c71a64641a087aac69a6f3e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkinJugadora
+  skins:
+  - nombre: Lobo
+    animaciones: {fileID: 9100000, guid: b5689b534bace514bb0d55f9be8ed78e, type: 2}
+    retrato: {fileID: 21300000, guid: 8d6b96853cd30234fb21a31977b2ac33, type: 3}
+  - nombre: "Ping\xFCino"
+    animaciones: {fileID: 22100000, guid: cacffbcf895650c4588077fd05e12738, type: 2}
+    retrato: {fileID: 21300000, guid: f00908c5099ed014d9d6b4efc70badb0, type: 3}
+  - nombre: Mapache
+    animaciones: {fileID: 22100000, guid: 47877ddaa2b670b46847c428396a4336, type: 2}
+    retrato: {fileID: 21300000, guid: 90afe9ce64d9bdc4498bc181b39a2040, type: 3}
+  - nombre: Caballero
+    animaciones: {fileID: 22100000, guid: 2d505f546f0c0044fbaa306ac276ff4b, type: 2}
+    retrato: {fileID: 21300000, guid: c2469c8fc58059f40b6c1edd14b4c0ae, type: 3}
+  - nombre: Rana
+    animaciones: {fileID: 22100000, guid: f6f6effd6c5db0048ae05b7419b5aab6, type: 2}
+    retrato: {fileID: 21300000, guid: 9919deb2f3c0f734c883fdb11ca1a4cf, type: 3}
+  - nombre: Robot
+    animaciones: {fileID: 22100000, guid: 1ee2a8027fb655441b7031b07e5f4ab8, type: 2}
+    retrato: {fileID: 21300000, guid: 8974c301eb7efdc41b97b56a18462b34, type: 3}
+  - nombre: Esqueleto
+    animaciones: {fileID: 22100000, guid: fa64f2e2eb5696442bfa09d657793aef, type: 2}
+    retrato: {fileID: 21300000, guid: f8e54d0087182a74cba660478eb83e90, type: 3}

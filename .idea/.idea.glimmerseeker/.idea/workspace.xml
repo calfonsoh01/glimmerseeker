@@ -12,11 +12,20 @@
   <component name="ChangeListManager">
     <list default="true" id="9cea20b9-8f83-4f8f-85fe-8a30f68dcfde" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.glimmerseeker/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.glimmerseeker/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Editor/CrearPantallaInicio.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Editor/CrearPantallaInicio.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center left.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center left.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center right.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center right.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center_grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/center_grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/left_grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/left_grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform center grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform center grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform left grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform left grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform right grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/platform right grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/right_grass.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/2D Forest Tileset Pack Toon Style/Day/Platform Blocks Day/right_grass.png.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/FantasyIconsPackFree/Atlases/Icons.spriteatlas" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FantasyIconsPackFree/Atlases/Icons.spriteatlas" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/player.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/player.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivelTutorial.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivelTutorial.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/scripts/Nivel/GestorNivel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Nivel/GestorNivel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

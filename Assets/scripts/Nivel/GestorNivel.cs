@@ -73,11 +73,26 @@ public class GestorNivel : MonoBehaviour
     // La llama la bandera de meta
     public void Victoria()
     {
+        Victoria(null);
+    }
+
+    // Igual, pero con un mensaje extra en el panel (por ejemplo, el del cofre)
+    public void Victoria(string mensajeExtra)
+    {
         if (panelVictoria == null || panelVictoria.activeSelf) return;
+
+        // Lo recogido en el nivel pasa al monedero, para gastarlo en la tienda
+        DatosJugador.Monedas += monedas;
+        DatosJugador.Gemas += gemas;
+        DatosJugador.MarcarNivelCompletado(SceneManager.GetActiveScene().name);
 
         panelVictoria.SetActive(true);
         if (textoResultado != null)
+        {
             textoResultado.text = "Gemas: " + gemas + " / " + totalGemas + "\nMonedas: " + monedas + " / " + totalMonedas;
+            if (!string.IsNullOrEmpty(mensajeExtra))
+                textoResultado.text += "\n\n" + mensajeExtra;
+        }
 
         Time.timeScale = 0f; // paramos el juego mientras se ve el panel
     }

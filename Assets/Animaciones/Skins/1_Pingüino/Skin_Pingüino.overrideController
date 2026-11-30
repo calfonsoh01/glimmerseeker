@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "Skin_Ping\xFCino"
+  m_Controller: {fileID: 9100000, guid: b5689b534bace514bb0d55f9be8ed78e, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d34c3ffe62974e09b836305236e15726, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 402baa496110bb24b95f15b7fc6f4e0a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 90cb700a2d6e4e798df215bd9a56021c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e21d1484ae7ee834cbe2cc55b5d01992, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: ab0d3c0399019d34cad53e03c6a6335b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 389c43ce31a46ac4e8ac3ab3d3f46c03, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8730d35040954bc7bf89b0ec575b15f2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 13c428e2a7ba47540a4a911b404c3f81, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9fffcf674176e174d842cfd9f1b1a430, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 20ff0d8c7133d9e4abf93991dda927b4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 31cf09a9cc2947378fa168b26efdc937, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e4128d8ed7a1b404fb1cdb0ec1b26a3d, type: 2}

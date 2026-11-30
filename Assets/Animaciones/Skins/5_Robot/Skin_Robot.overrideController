@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Skin_Robot
+  m_Controller: {fileID: 9100000, guid: b5689b534bace514bb0d55f9be8ed78e, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d34c3ffe62974e09b836305236e15726, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 53acd96ed62b756488422a219cc4cc02, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 90cb700a2d6e4e798df215bd9a56021c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 97392a7acad740f4f829aacbe10beede, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: ab0d3c0399019d34cad53e03c6a6335b, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 39ee8857452292644857835f9804798b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8730d35040954bc7bf89b0ec575b15f2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5c9696f83a5c82b4aba8934a98782237, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9fffcf674176e174d842cfd9f1b1a430, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 214c51d5fab7bf548be353b0b2df34f5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 31cf09a9cc2947378fa168b26efdc937, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 58f24b9729437d646b6c75a8253c1413, type: 2}

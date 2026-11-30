@@ -370,7 +370,7 @@ public static class CrearNivelTutorial
 #endif
     }
 
-    static Text Contador(Transform padre, string nombre, Sprite icono, Vector2 posicion)
+    internal static Text Contador(Transform padre, string nombre, Sprite icono, Vector2 posicion)
     {
         var img = CrearImagen(nombre, padre, icono);
         img.preserveAspect = true;
@@ -431,7 +431,7 @@ public static class CrearNivelTutorial
     }
 
     // Carga un PNG como Sprite y ajusta cómo se importa
-    static Sprite CargarSprite(string ruta, float pixelesPorUnidad = 100f, Vector4 borde = default, bool paraRepetir = false)
+    internal static Sprite CargarSprite(string ruta, float pixelesPorUnidad = 100f, Vector4 borde = default, bool paraRepetir = false)
     {
         var imp = AssetImporter.GetAtPath(ruta) as TextureImporter;
         if (imp == null)
@@ -469,7 +469,7 @@ public static class CrearNivelTutorial
 
     // ================= Ayudantes de interfaz =================
 
-    static Image CrearImagen(string nombre, Transform padre, Sprite sprite)
+    internal static Image CrearImagen(string nombre, Transform padre, Sprite sprite)
     {
         var go = new GameObject(nombre, typeof(RectTransform), typeof(Image));
         go.transform.SetParent(padre, false);
@@ -478,7 +478,7 @@ public static class CrearNivelTutorial
         return img;
     }
 
-    static Text CrearTexto(string nombre, Transform padre, string contenido, int tamano, Color color)
+    internal static Text CrearTexto(string nombre, Transform padre, string contenido, int tamano, Color color)
     {
         var go = new GameObject(nombre, typeof(RectTransform), typeof(Text));
         go.transform.SetParent(padre, false);
@@ -495,7 +495,7 @@ public static class CrearNivelTutorial
         return t;
     }
 
-    static Button CrearBotonSprite(string nombre, Transform padre, Sprite sprite, Vector2 tamano, Vector2 posicion, string texto, int tamanoTexto)
+    internal static Button CrearBotonSprite(string nombre, Transform padre, Sprite sprite, Vector2 tamano, Vector2 posicion, string texto, int tamanoTexto)
     {
         var img = CrearImagen(nombre, padre, sprite);
         img.preserveAspect = true;
@@ -520,14 +520,14 @@ public static class CrearNivelTutorial
         return boton;
     }
 
-    static void Borde(GameObject go, Color color, float grosor)
+    internal static void Borde(GameObject go, Color color, float grosor)
     {
         var o = go.AddComponent<Outline>();
         o.effectColor = color;
         o.effectDistance = new Vector2(grosor, -grosor);
     }
 
-    static void Estirar(RectTransform r)
+    internal static void Estirar(RectTransform r)
     {
         r.anchorMin = Vector2.zero;
         r.anchorMax = Vector2.one;

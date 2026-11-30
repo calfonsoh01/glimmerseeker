@@ -1,0 +1,75 @@
+using UnityEngine;
+
+// Lo que el juego recuerda entre partidas: monedas, gemas y personajes.
+// Se guarda con PlayerPrefs (un pequeño "almacén" de Unity en el ordenador).
+// Al ser "static" se usa desde cualquier script sin ponerlo en ningún objeto:
+//     DatosJugador.Monedas += 5;
+//     if (DatosJugador.SkinDesbloqueada(1)) ...
+public static class DatosJugador
+{
+    // ---------- Monedero (para la tienda) ----------
+
+    public static int Monedas
+    {
+        get { return PlayerPrefs.GetInt("monedas", 0); }
+        set { PlayerPrefs.SetInt("monedas", Mathf.Max(0, value)); PlayerPrefs.Save(); }
+    }
+
+    public static int Gemas
+    {
+        get { return PlayerPrefs.GetInt("gemas", 0); }
+        set { PlayerPrefs.SetInt("gemas", Mathf.Max(0, value)); PlayerPrefs.Save(); }
+    }
+
+    // Para la tienda: intenta pagar. Devuelve true si había bastante dinero.
+    public static bool Pagar(int monedas, int gemas)
+    {
+        if (Monedas < monedas || Gemas < gemas) return false;
+        Monedas -= monedas;
+        Gemas -= gemas;
+        return true;
+    }
+
+    // ---------- Personajes (skins) ----------
+    // 0 = Lobo (la de siempre) · 1 = Pingüino · 2 = Mapache · 3 = Caballero
+    // 4 = Rana · 5 = Robot · 6 = Esqueleto
+
+    // La skin 0 está siempre desbloqueada
+    public static bool SkinDesbloqueada(int numero)
+    {
+        return numero == 0 || PlayerPrefs.GetInt("skin_" + numero, 0) == 1;
+    }
+
+    public static void DesbloquearSkin(int numero)
+    {
+        PlayerPrefs.SetInt("skin_" + numero, 1);
+        PlayerPrefs.Save();
+    }
+
+    // La skin que el jugador ha elegido para jugar
+    public static int SkinElegida
+    {
+        get { return PlayerPrefs.GetInt("skin_elegida", 0); }
+        set { PlayerPrefs.SetInt("skin_elegida", value); PlayerPrefs.Save(); }
+    }
+
+    // ---------- Niveles ----------
+
+    public static bool NivelCompletado(string escena)
+    {
+        return PlayerPrefs.GetInt("nivel_" + escena, 0) == 1;
+    }
+
+    public static void MarcarNivelCompletado(string escena)
+    {
+        PlayerPrefs.SetInt("nivel_" + escena, 1);
+        PlayerPrefs.Save();
+    }
+
+    // Para hacer pruebas: empieza de cero
+    public static void BorrarTodo()
+    {
+        PlayerPrefs.DeleteAll();
+        PlayerPrefs.Save();
+    }
+}
