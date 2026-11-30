@@ -9,8 +9,6 @@ using UnityEngine.EventSystems;
 using UnityEngine.Events;
 using UnityEngine.UI;
 
-// Herramienta de editor: crea la escena "MenuInicio" con todo montado.
-// Úsala desde el menú superior de Unity:  Herramientas > Crear Pantalla de Inicio
 public static class CrearPantallaInicio
 {
     const string RutaEscena = "Assets/Scenes/MenuInicio.unity";
