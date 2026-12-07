@@ -15,11 +15,12 @@ public static class CrearPantallaInicio
     const string NombreJuego = "Glimmer Seeker";
 
     // ---- Assets que usa la pantalla ----
-    const string RutaFondo = "Assets/Chibi Monster Free (Unique Skill Animated Prefab with SFX)/Demo/Art/BG.png";
+    const string RutaFondo = "Assets/Sprites/UI/FondoMenu.png"; // montado con las capas del "2D Forest Tileset Pack Toon Style"
     const string RutaCinta = "Assets/Chibi Monster Free (Unique Skill Animated Prefab with SFX)/Demo/Art/BGRoad.png";
     const string CarpetaPersonaje = "Assets/PlayerCharacters/2D Characters-Cute Adventurers/Sprites/ImageSequence/s0";
     const string BotonVerde = "Assets/Buttons/PNG/6button_green_middle.png";
     const string BotonAzul = "Assets/Buttons/PNG/5button_blue_middle.png";
+    const string BotonMorado = "Assets/Buttons/PNG/7button_green_middle.png";
     const string IconoAyuda = "Assets/Art By Kandles/Basic Icons/Textures/Large/QuestionMark.png";
     const string IconoOk = "Assets/Art By Kandles/Basic Icons/Textures/Large/Checkmark.png";
 
@@ -65,12 +66,12 @@ public static class CrearPantallaInicio
         Estirar(fondo.rectTransform);
         var ajuste = fondo.gameObject.AddComponent<AspectRatioFitter>();
         ajuste.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
-        ajuste.aspectRatio = 1950f / 1300f;
+        ajuste.aspectRatio = 1920f / 1080f;
         fondo.raycastTarget = false;
 
         var oscurecer = CrearImagen("Oscurecer", raiz, null);
         Estirar(oscurecer.rectTransform);
-        oscurecer.color = new Color(0, 0, 0, 0.25f);
+        oscurecer.color = new Color(0, 0, 0, 0.15f);
         oscurecer.raycastTarget = false;
 
         // ---------- Título sobre la cinta ----------
@@ -120,7 +121,7 @@ public static class CrearPantallaInicio
         // ---------- Botones principales (pack Buttons) ----------
         //            [   JUGAR   ]          <- la partida de verdad
         //   Nivel 1 · 0 monedas · 0 gemas   <- progreso guardado
-        //   [ TUTORIAL ]  [  SALIR  ]
+        //   [ TUTORIAL ]  [ TIENDA ]  [  SALIR  ]
         var botonJugar = CrearBotonSprite("BotonJugar", raiz, CargarSprite(BotonVerde), new Vector2(440, 190), new Vector2(0, -110), "JUGAR", 64);
         UnityEventTools.AddPersistentListener(botonJugar.onClick, menu.Jugar);
 
@@ -129,10 +130,13 @@ public static class CrearPantallaInicio
         menu.textoProgreso.rectTransform.anchoredPosition = new Vector2(0, -235);
         Borde(menu.textoProgreso.gameObject, MarronOscuro, 3);
 
-        var botonTutorial = CrearBotonSprite("BotonTutorial", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(-190, -370), "TUTORIAL", 48);
+        var botonTutorial = CrearBotonSprite("BotonTutorial", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(-400, -370), "TUTORIAL", 48);
         UnityEventTools.AddPersistentListener(botonTutorial.onClick, menu.JugarTutorial);
 
-        var botonSalir = CrearBotonSprite("BotonSalir", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(190, -370), "SALIR", 52);
+        var botonTienda = CrearBotonSprite("BotonTienda", raiz, CargarSprite(BotonMorado), new Vector2(360, 155), new Vector2(0, -370), "TIENDA", 52);
+        UnityEventTools.AddPersistentListener(botonTienda.onClick, menu.AbrirTienda);
+
+        var botonSalir = CrearBotonSprite("BotonSalir", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(400, -370), "SALIR", 52);
         UnityEventTools.AddPersistentListener(botonSalir.onClick, menu.Salir);
 
         // ---------- Botón de ayuda arriba a la derecha (Basic Icons) ----------

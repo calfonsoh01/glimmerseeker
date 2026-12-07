@@ -10,90 +10,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cea20b9-8f83-4f8f-85fe-8a30f68dcfde" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Skin_Pingüino.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/1_Pingüino/Skin_Pingüino.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Skin_Mapache.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/2_Mapache/Skin_Mapache.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Skin_Caballero.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/3_Caballero/Skin_Caballero.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Skin_Rana.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/4_Rana/Skin_Rana.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Skin_Robot.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/5_Robot/Skin_Robot.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Die.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Die.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/DoubleJump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/DoubleJump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Fall.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Fall.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Idle.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Idle.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Jump.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Jump.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Run.anim" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Run.anim" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Skin_Esqueleto.overrideController" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Animaciones/Skins/6_Esqueleto/Skin_Esqueleto.overrideController" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/FantasyIconsPackFree/Atlases/Icons.spriteatlas" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/FantasyIconsPackFree/Atlases/Icons.spriteatlas" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Forest sprite pack/Sprites/forest gr fill.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Forest sprite pack/Sprites/forest gr fill.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/player.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/player.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Nivel0_Tutorial.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Nivel0_Tutorial.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Nivel1_Bosque.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Nivel1_Bosque.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Nivel1_Bosque.unity.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Nivel1_Bosque.unity.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Sprites/Nivel/Gema.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Sprites/Nivel/Gema.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Sprites/Nivel/Gema.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Sprites/Nivel/Gema.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Sprites/Nivel/Moneda.png" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Sprites/Nivel/Moneda.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Sprites/Nivel/Moneda.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Sprites/Nivel/Moneda.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/SImpleVectorIcons_Background.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/SImpleVectorIcons_Background.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/Sample.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/Sample.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/Sample.unity.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Sample/Sample.unity.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Coins.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Coins.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Food.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Food.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Gems.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Gems.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Hammer.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Hammer.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Iron.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Iron.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Wood.eps.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/Source/UI_Graphic_Resource_Wood.eps.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Coins.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Coins.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Food.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Food.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Gems.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Gems.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Iron.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Iron.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Tools.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Tools.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Wood.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Resource Vector Graphics/UI_Graphic_Resource_Wood.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivel1.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivel1.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivelTutorial.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Editor/CrearNivelTutorial.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Editor/CrearPantallaInicio.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Editor/CrearPantallaInicio.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Menu/MenuPrincipal.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Menu/MenuPrincipal.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Nivel/GestorNivel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Nivel/GestorNivel.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Nivel/PlataformaMovil.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Nivel/PlataformaMovil.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/Nivel/ZonaCaida.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/Nivel/ZonaCaida.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/PlayerScripts/DatosJugador.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/PlayerScripts/DatosJugador.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/scripts/PlayerScripts/PlayerMovement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/scripts/PlayerScripts/PlayerMovement.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
-    </list>
+    <list default="true" id="9cea20b9-8f83-4f8f-85fe-8a30f68dcfde" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -118,27 +35,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "develop",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "rider.unittesting.toolwindow.stripe.button.shown": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;rider.unittesting.toolwindow.stripe.button.shown&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe" />

@@ -1,16 +1,16 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-// La barra de vida del marcador (arriba a la izquierda, debajo de las monedas).
+// La barra de vida del marcador (arriba a la izquierda).
 // Busca sola a la jugadora y se apunta a su Salud para enterarse de los cambios.
 //
 // - "Relleno": la vida actual. Cambia de color: verde > amarillo > rojo.
 // - "Rastro": una franja clara que se queda detrás y baja despacio,
 //   para que se vea cuánto se ha perdido en el golpe.
 //
-// La crea la herramienta  Herramientas > Añadir barra de vida a los niveles
+// Forma parte del marcador que crea  Herramientas > Actualizar interfaz de los niveles
 // (y los scripts que construyen los niveles). Si un nivel no la tiene,
-// el GestorNivel la crea al empezar.
+// el GestorNivel crea una al empezar.
 public class BarraVida : MonoBehaviour
 {
     public RectTransform relleno;
@@ -94,22 +94,21 @@ public class BarraVida : MonoBehaviour
     static readonly Color Crema = new Color(1f, 0.95f, 0.82f);
     static readonly Color MarronOscuro = new Color(0.22f, 0.13f, 0.06f);
 
+    // Barra grande con icono (la que se usa si el nivel no tiene marcador nuevo)
     public static BarraVida Crear(Transform canvas, Sprite icono)
     {
-        // Contenedor, debajo del marcador de monedas
         var raiz = new GameObject("BarraVida", typeof(RectTransform));
         raiz.transform.SetParent(canvas, false);
         var rt = raiz.GetComponent<RectTransform>();
         rt.anchorMin = rt.anchorMax = new Vector2(0, 1);
         rt.pivot = new Vector2(0, 1);
-        rt.sizeDelta = new Vector2(520, 90);
-        rt.anchoredPosition = new Vector2(60, -260);
+        rt.sizeDelta = new Vector2(400, 60);
+        rt.anchoredPosition = new Vector2(30, -30);
 
         // Que quede por detrás del panel de victoria
         var panel = canvas.Find("PanelVictoria");
         if (panel != null) raiz.transform.SetSiblingIndex(panel.GetSiblingIndex());
 
-        // Icono (la pócima)
         if (icono != null)
         {
             var imgIcono = Imagen("Icono", raiz.transform, icono, Color.white);
@@ -117,28 +116,36 @@ public class BarraVida : MonoBehaviour
             var r = imgIcono.rectTransform;
             r.anchorMin = r.anchorMax = new Vector2(0, 0.5f);
             r.pivot = new Vector2(0, 0.5f);
-            r.sizeDelta = new Vector2(90, 90);
+            r.sizeDelta = new Vector2(56, 56);
             r.anchoredPosition = Vector2.zero;
         }
 
+        var zona = new GameObject("Barra", typeof(RectTransform)).GetComponent<RectTransform>();
+        zona.SetParent(raiz.transform, false);
+        zona.anchorMin = zona.anchorMax = new Vector2(0, 0.5f);
+        zona.pivot = new Vector2(0, 0.5f);
+        zona.sizeDelta = new Vector2(320, 30);
+        zona.anchoredPosition = new Vector2(70, 0);
+        return CrearBarra(zona, 22);
+    }
+
+    // Construye la barra (marco, fondo, rastro, relleno y texto) ocupando todo "zona"
+    public static BarraVida CrearBarra(RectTransform zona, int tamanoTexto)
+    {
         // Marco marrón con borde crema
-        var marco = Imagen("Marco", raiz.transform, null, MarronOscuro);
-        var rm = marco.rectTransform;
-        rm.anchorMin = rm.anchorMax = new Vector2(0, 0.5f);
-        rm.pivot = new Vector2(0, 0.5f);
-        rm.sizeDelta = new Vector2(400, 44);
-        rm.anchoredPosition = new Vector2(105, 0);
+        var marco = Imagen("Marco", zona, null, MarronOscuro);
+        Estirar(marco.rectTransform);
         var borde = marco.gameObject.AddComponent<Outline>();
         borde.effectColor = Crema;
-        borde.effectDistance = new Vector2(3, -3);
+        borde.effectDistance = new Vector2(2, -2);
 
         // Zona interior (con un pequeño margen dentro del marco)
         var interior = new GameObject("Interior", typeof(RectTransform)).GetComponent<RectTransform>();
         interior.SetParent(marco.transform, false);
         interior.anchorMin = Vector2.zero;
         interior.anchorMax = Vector2.one;
-        interior.offsetMin = new Vector2(5, 5);
-        interior.offsetMax = new Vector2(-5, -5);
+        interior.offsetMin = new Vector2(3, 3);
+        interior.offsetMax = new Vector2(-3, -3);
 
         var fondo = Imagen("Fondo", interior, null, new Color(0.1f, 0.06f, 0.03f));
         Estirar(fondo.rectTransform);
@@ -162,7 +169,7 @@ public class BarraVida : MonoBehaviour
         var t = textoGO.GetComponent<Text>();
         t.text = "100 / 100";
         t.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-        t.fontSize = 28;
+        t.fontSize = tamanoTexto;
         t.fontStyle = FontStyle.Bold;
         t.color = Color.white;
         t.alignment = TextAnchor.MiddleCenter;
@@ -170,9 +177,9 @@ public class BarraVida : MonoBehaviour
         Estirar(t.rectTransform);
         var bordeTexto = textoGO.AddComponent<Outline>();
         bordeTexto.effectColor = MarronOscuro;
-        bordeTexto.effectDistance = new Vector2(2, -2);
+        bordeTexto.effectDistance = new Vector2(1.5f, -1.5f);
 
-        var barra = raiz.AddComponent<BarraVida>();
+        var barra = zona.gameObject.AddComponent<BarraVida>();
         barra.relleno = relleno.rectTransform;
         barra.rastro = rastro.rectTransform;
         barra.imagenRelleno = relleno;

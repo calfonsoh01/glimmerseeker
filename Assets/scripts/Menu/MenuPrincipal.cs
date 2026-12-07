@@ -8,6 +8,7 @@ public class MenuPrincipal : MonoBehaviour
 {
     [Header("Escenas (nombres EXACTOS, y tienen que estar en la lista de escenas)")]
     public string escenaTutorial = "Nivel0_Tutorial";
+    public string escenaTienda = "Tienda";
 
     [Tooltip("Los niveles de la partida, EN ORDEN. Cuando crees el nivel 2, añádelo aquí detrás.")]
     public string[] niveles = { "Nivel1_Bosque", "Nivel2_Islas" };
@@ -38,6 +39,12 @@ public class MenuPrincipal : MonoBehaviour
     public void JugarTutorial()
     {
         SceneManager.LoadScene(escenaTutorial);
+    }
+
+    // Botón TIENDA
+    public void AbrirTienda()
+    {
+        SceneManager.LoadScene(escenaTienda);
     }
 
     // Ej.: "Nivel 1  ·  35 monedas  ·  4 gemas"

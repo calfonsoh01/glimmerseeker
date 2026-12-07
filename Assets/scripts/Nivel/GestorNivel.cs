@@ -18,6 +18,8 @@ public class GestorNivel : MonoBehaviour
     [Header("Panel de victoria")]
     public GameObject panelVictoria;
     public Text textoResultado;
+    [Tooltip("Botón CONTINUAR: se esconde si este es el último nivel")]
+    public GameObject botonSiguiente;
 
     [Header("Reaparición")]
     [Tooltip("Dónde vuelve la jugadora si se cae. Los checkpoints lo van cambiando.")]
@@ -38,6 +40,10 @@ public class GestorNivel : MonoBehaviour
 
     int gemas, monedas;
     int totalGemas, totalMonedas;
+
+    // Lo recogido en este nivel (aún sin guardar). Lo usa el inventario.
+    public int MonedasRecogidas { get { return monedas; } }
+    public int GemasRecogidas { get { return gemas; } }
 
     GameObject jugadora;
     Salud saludJugadora;
@@ -157,17 +163,43 @@ public class GestorNivel : MonoBehaviour
         }
 
         panelVictoria.SetActive(true);
+        string siguiente = NombreSiguienteNivel();
+        if (botonSiguiente != null) botonSiguiente.SetActive(siguiente != null);
+
         if (textoResultado != null)
         {
             textoResultado.text = "Gemas: " + gemas + " / " + totalGemas + "\nMonedas: " + monedas + " / " + totalMonedas;
             if (!string.IsNullOrEmpty(mensajeExtra))
                 textoResultado.text += "\n\n" + mensajeExtra;
+            if (siguiente == null && guardaProgreso)
+                textoResultado.text += "\n\n¡Has superado todos los niveles!";
         }
 
         Time.timeScale = 0f; // paramos el juego mientras se ve el panel
     }
 
+    // El nivel que va detrás de este en la lista de escenas (File > Build Profiles),
+    // o null si no hay más niveles (la escena siguiente no empieza por "Nivel")
+    public static string NombreSiguienteNivel()
+    {
+        int siguiente = SceneManager.GetActiveScene().buildIndex + 1;
+        if (siguiente <= 0 || siguiente >= SceneManager.sceneCountInBuildSettings) return null;
+
+        string ruta = SceneUtility.GetScenePathByBuildIndex(siguiente);
+        string nombre = System.IO.Path.GetFileNameWithoutExtension(ruta);
+        return nombre.StartsWith("Nivel") ? nombre : null;
+    }
+
     // ---- Botones ----
+
+    // Botón CONTINUAR
+    public void SiguienteNivel()
+    {
+        string siguiente = NombreSiguienteNivel();
+        if (siguiente != null) SceneManager.LoadScene(siguiente);
+        else VolverAlMenu();
+    }
+
     public void Reiniciar()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);

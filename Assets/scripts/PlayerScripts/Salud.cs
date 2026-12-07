@@ -6,7 +6,7 @@ using UnityEngine;
 // pueden llevar este mismo script (así se les podrá quitar vida con las armas).
 //
 //   salud.RecibirDanio(20)   le quita vida  (pinchos, obstáculos y, en el futuro, enemigos)
-//   salud.Curar(30)          le devuelve vida (pócimas y, en el futuro, comida de la tienda)
+//   salud.Curar(30)          le devuelve vida (las pócimas)
 //
 // Después de un golpe es invulnerable un momento (y parpadea), para que un mismo
 // pincho no le quite toda la vida de una vez.
@@ -74,6 +74,12 @@ public class Salud : MonoBehaviour
         VidaActual = Mathf.Min(vidaMaxima, VidaActual + cantidad);
         if (AlCambiar != null) AlCambiar(VidaActual, vidaMaxima);
         return true;
+    }
+
+    // Igual que Curar, pero con un porcentaje de la vida máxima (25 = una cuarta parte)
+    public bool CurarPorcentaje(int porcentaje)
+    {
+        return Curar(Mathf.CeilToInt(vidaMaxima * porcentaje / 100f));
     }
 
     // Vida llena otra vez (al reaparecer después de morir)

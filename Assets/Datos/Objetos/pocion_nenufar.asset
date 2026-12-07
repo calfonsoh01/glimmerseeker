@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69743c5fd38d6d84c9f3ddd53cce3efc, type: 3}
+  m_Name: pocion_nenufar
+  m_EditorClassIdentifier: Assembly-CSharp::Objeto
+  id: pocion_nenufar
+  nombre: "P\xF3cima de nen\xFAfar"
+  tipo: 1
+  icono: {fileID: 21300000, guid: 32083ad41a92c934483929b78559adc0, type: 3}
+  precioMonedas: 20
+  precioGemas: 0
+  curacion: 15
+  danio: 0

@@ -321,11 +321,6 @@ public static class CrearNivelTutorial
         canvasGO.AddComponent<GraphicRaycaster>();
         var raiz = canvasGO.transform;
 
-        // Marcador arriba a la izquierda
-        gestor.textoGemas = Contador(raiz, "MarcadorGemas", sprGema, new Vector2(60, -60));
-        gestor.textoMonedas = Contador(raiz, "MarcadorMonedas", sprMoneda, new Vector2(60, -160));
-        BarraVida.Crear(raiz, HerramientasVida.SpritePocion());
-
         // Botón de menú arriba a la derecha
         var botonMenu = CrearBotonSprite("BotonMenu", raiz, CargarSprite(IconoMenu), new Vector2(110, 110), Vector2.zero, null, 0);
         var rtMenu = botonMenu.GetComponent<RectTransform>();
@@ -360,6 +355,9 @@ public static class CrearNivelTutorial
         UnityEventTools.AddPersistentListener(menu.onClick, gestor.VolverAlMenu);
 
         gestor.panelVictoria = velo.gameObject;
+
+        // Marcador (vida, monedas, gemas) y mochila, por detrás del panel de victoria
+        ConstructorInterfaz.Marcador(raiz, gestor);
         velo.gameObject.SetActive(false);
 
         // EventSystem (para que los botones respondan)

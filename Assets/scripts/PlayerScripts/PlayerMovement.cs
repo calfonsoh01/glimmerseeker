@@ -29,6 +29,9 @@ public class PlayerMovement : MonoBehaviour
         // Si ha muerto, ya no se puede controlar
         if (dead) return;
 
+        // Con el juego en pausa (inventario abierto) no se lee el teclado
+        if (Time.timeScale == 0f) return;
+
         // Después de un golpe sale despedida y no se controla durante un momento
         if (tiempoEmpujada > 0f)
         {

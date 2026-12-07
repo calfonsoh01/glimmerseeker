@@ -395,9 +395,6 @@ public static class ConstructorNivel
         canvasGO.AddComponent<GraphicRaycaster>();
         var raiz = canvasGO.transform;
 
-        gestor.textoGemas = CrearNivelTutorial.Contador(raiz, "MarcadorGemas", sprGema, new Vector2(60, -60));
-        gestor.textoMonedas = CrearNivelTutorial.Contador(raiz, "MarcadorMonedas", sprMoneda, new Vector2(60, -160));
-        BarraVida.Crear(raiz, HerramientasVida.SpritePocion());
 
         var botonMenu = CrearNivelTutorial.CrearBotonSprite("BotonMenu", raiz, CrearNivelTutorial.CargarSprite(IconoMenu), new Vector2(110, 110), Vector2.zero, null, 0);
         var rtMenu = botonMenu.GetComponent<RectTransform>();
@@ -439,6 +436,9 @@ public static class ConstructorNivel
 
         gestor.panelVictoria = velo.gameObject;
         velo.gameObject.SetActive(false);
+
+        // Marcador (vida, monedas, gemas) y mochila, por detrás del panel de victoria
+        ConstructorInterfaz.Marcador(raiz, gestor);
 
         var es = new GameObject("EventSystem");
         es.AddComponent<EventSystem>();

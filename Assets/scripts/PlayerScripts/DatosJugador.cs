@@ -75,6 +75,98 @@ public static class DatosJugador
         return niveles.Length - 1;
     }
 
+    // ---------- Mochila (inventario) ----------
+    // Tiene 6 huecos. En cada hueco cabe UN objeto (una pócima o un arma).
+    // Se guarda como texto con los ids separados por comas, por ejemplo:
+    //     "manzana,,hacha,pocion_pequena,,"   (los huecos vacíos no tienen nada)
+    // Las monedas y las gemas NO ocupan hueco.
+
+    public const int TamanoMochila = 6;
+
+    // Devuelve los 6 huecos ("" = vacío)
+    public static string[] Mochila()
+    {
+        var huecos = new string[TamanoMochila];
+        string[] guardado = PlayerPrefs.GetString("mochila", "").Split(',');
+        for (int i = 0; i < TamanoMochila; i++)
+            huecos[i] = i < guardado.Length ? guardado[i] : "";
+        return huecos;
+    }
+
+    static void GuardarMochila(string[] huecos)
+    {
+        PlayerPrefs.SetString("mochila", string.Join(",", huecos));
+        PlayerPrefs.Save();
+    }
+
+    public static bool MochilaLlena()
+    {
+        foreach (string id in Mochila())
+            if (string.IsNullOrEmpty(id)) return false;
+        return true;
+    }
+
+    public static bool TieneEnMochila(string id)
+    {
+        return System.Array.IndexOf(Mochila(), id) >= 0;
+    }
+
+    // Mete un objeto en el primer hueco libre. Devuelve false si la mochila está llena.
+    public static bool MeterEnMochila(string id)
+    {
+        var huecos = Mochila();
+        for (int i = 0; i < huecos.Length; i++)
+        {
+            if (string.IsNullOrEmpty(huecos[i]))
+            {
+                huecos[i] = id;
+                GuardarMochila(huecos);
+                return true;
+            }
+        }
+        return false;
+    }
+
+    // Saca el objeto de un hueco (al usarlo o venderlo) y devuelve cuál era
+    public static string SacarDeMochila(int hueco)
+    {
+        var huecos = Mochila();
+        if (hueco < 0 || hueco >= huecos.Length) return "";
+        string id = huecos[hueco];
+        huecos[hueco] = "";
+        GuardarMochila(huecos);
+
+        // Si era el arma que llevaba en la mano, ya no lleva ninguna
+        if (id == ArmaEquipada && !TieneEnMochila(id)) ArmaEquipada = "";
+        return id;
+    }
+
+    // Vacía los huecos con objetos que ya no existen en el juego
+    // (por ejemplo, la comida que se compró antes de quitarla de la tienda).
+    // "existe" es una pregunta: ¿este id sigue en el catálogo?
+    public static void LimpiarMochila(System.Func<string, bool> existe)
+    {
+        var huecos = Mochila();
+        bool cambiado = false;
+        for (int i = 0; i < huecos.Length; i++)
+        {
+            if (!string.IsNullOrEmpty(huecos[i]) && !existe(huecos[i]))
+            {
+                huecos[i] = "";
+                cambiado = true;
+            }
+        }
+        if (cambiado) GuardarMochila(huecos);
+        if (ArmaEquipada != "" && !existe(ArmaEquipada)) ArmaEquipada = "";
+    }
+
+    // El arma que lleva en la mano (su id, o "" si ninguna)
+    public static string ArmaEquipada
+    {
+        get { return PlayerPrefs.GetString("arma_equipada", ""); }
+        set { PlayerPrefs.SetString("arma_equipada", value); PlayerPrefs.Save(); }
+    }
+
     // Para hacer pruebas: empieza de cero
     public static void BorrarTodo()
     {
