@@ -12,9 +12,9 @@ using UnityEngine.UI;
 //
 // Mapa del nivel (de izquierda a derecha). "y" es la altura del suelo; debajo de los huecos hay un río.
 //   TRAMO 1  x 0-44    Pradera: suelo, un escalón y dos huecos pequeños
-//   TRAMO 2  x 44-76   CHECKPOINT 1 · gran foso con 5 plataformas flotantes
-//   TRAMO 3  x 76-123  CHECKPOINT 2 · ascensor hasta una repisa alta y bajada por plataformas
-//   TRAMO 4  x 123-147 CHECKPOINT 3 · pilares sobre un foso
+//   TRAMO 2  x 44-76   Gran foso con 5 plataformas flotantes
+//   TRAMO 3  x 76-123  CHECKPOINT (el único) · ascensor hasta una repisa alta y bajada por plataformas
+//   TRAMO 4  x 123-147 Pilares sobre un foso
 //   TRAMO 5  x 147-170 Explanada final con el COFRE (se rescata al Pingüino)
 public static class CrearNivel1
 {
@@ -41,6 +41,7 @@ public static class CrearNivel1
     const float PixelesPorUnidadBloques = 450f; // un bloque de piedra (550 px) mide ~1.2 unidades
     const float FondoDelSuelo = -7f;            // hasta dónde bajan los bloques de tierra
     const float FinalDelNivel = 170f;
+    const float Hundir = 0.06f;                 // cuánto se hunden los pies en la hierba (para que no parezca que flota)
 
     // ---- Cámara ----
     const float TamanoCamara = 4.2f;
@@ -276,9 +277,8 @@ public static class CrearNivel1
         caida.AddComponent<ZonaCaida>();
 
         // Checkpoints (con su cartel)
-        Checkpoint(46f, 0f);
+        // Un solo punto de control, a mitad del nivel (más reto)
         Checkpoint(78.5f, 0.5f);
-        Checkpoint(125.5f, 0.5f);
     }
 
     // Un bloque de tierra con hierba arriba, de xIzq a xDer, con la superficie en yArriba.
@@ -309,8 +309,8 @@ public static class CrearNivel1
         // Un solo collider para todo el bloque
         var col = suelo.AddComponent<BoxCollider2D>();
         float alto = yArriba - FondoDelSuelo;
-        col.size = new Vector2(xDer - xIzq - 0.1f, alto);
-        col.offset = new Vector2(0f, -alto / 2f);
+        col.size = new Vector2(xDer - xIzq - 0.1f, alto - Hundir);
+        col.offset = new Vector2(0f, -(alto + Hundir) / 2f); // un poco por debajo del borde de la hierba
     }
 
     // Plataforma flotante. Se puede atravesar desde abajo (PlatformEffector2D "one way").
@@ -328,7 +328,7 @@ public static class CrearNivel1
 
         var col = plataforma.AddComponent<BoxCollider2D>();
         col.size = new Vector2(xDer - xIzq - 0.1f, 0.25f);
-        col.offset = new Vector2(0f, -0.125f);
+        col.offset = new Vector2(0f, -0.125f - Hundir);
         col.usedByEffector = true;
         var efecto = plataforma.AddComponent<PlatformEffector2D>();
         efecto.useOneWay = true;  // solo frena si llegas desde arriba
@@ -627,6 +627,7 @@ public static class CrearNivel1
         // Marcador
         gestor.textoGemas = CrearNivelTutorial.Contador(raiz, "MarcadorGemas", sprGema, new Vector2(60, -60));
         gestor.textoMonedas = CrearNivelTutorial.Contador(raiz, "MarcadorMonedas", sprMoneda, new Vector2(60, -160));
+        BarraVida.Crear(raiz, HerramientasVida.SpritePocion());
 
         // Botón de menú
         var botonMenu = CrearNivelTutorial.CrearBotonSprite("BotonMenu", raiz, CrearNivelTutorial.CargarSprite(IconoMenu), new Vector2(110, 110), Vector2.zero, null, 0);

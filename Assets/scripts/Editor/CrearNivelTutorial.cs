@@ -68,6 +68,7 @@ public static class CrearNivelTutorial
 
         // ---------- Gestor del nivel ----------
         var gestor = new GameObject("GestorNivel").AddComponent<GestorNivel>();
+        gestor.guardaProgreso = false; // el tutorial es de práctica: no suma monedas a la partida
 
         // ---------- Jugadora ----------
         var jugadora = CrearJugadora();
@@ -323,6 +324,7 @@ public static class CrearNivelTutorial
         // Marcador arriba a la izquierda
         gestor.textoGemas = Contador(raiz, "MarcadorGemas", sprGema, new Vector2(60, -60));
         gestor.textoMonedas = Contador(raiz, "MarcadorMonedas", sprMoneda, new Vector2(60, -160));
+        BarraVida.Crear(raiz, HerramientasVida.SpritePocion());
 
         // Botón de menú arriba a la derecha
         var botonMenu = CrearBotonSprite("BotonMenu", raiz, CargarSprite(IconoMenu), new Vector2(110, 110), Vector2.zero, null, 0);
@@ -401,7 +403,7 @@ public static class CrearNivelTutorial
         var menu = Object.FindFirstObjectByType<MenuPrincipal>();
         if (menu != null)
         {
-            menu.escenaJuego = NombreEscena; // el botón JUGAR lleva al tutorial
+            menu.escenaTutorial = NombreEscena; // el botón TUTORIAL lleva aquí
             EditorUtility.SetDirty(menu);
             EditorSceneManager.MarkSceneDirty(escenaMenu);
             EditorSceneManager.SaveScene(escenaMenu);

@@ -14,6 +14,7 @@ public class PlayerMovement : MonoBehaviour
     private bool canDoubleJump;    // ¿le queda el segundo salto?
     private bool doubleJumping;    // ¿está haciendo la voltereta?
     private bool dead;             // ¿ha muerto?
+    private float tiempoEmpujada;  // segundos que le quedan sin control tras un golpe
     private string currentAnim;    // animación que se está viendo ahora
 
     void Start()
@@ -27,6 +28,13 @@ public class PlayerMovement : MonoBehaviour
     {
         // Si ha muerto, ya no se puede controlar
         if (dead) return;
+
+        // Después de un golpe sale despedida y no se controla durante un momento
+        if (tiempoEmpujada > 0f)
+        {
+            tiempoEmpujada -= Time.deltaTime;
+            return;
+        }
 
         // 1. Leer las teclas: flechas o A/D
         float move = 0f;
@@ -78,13 +86,32 @@ public class PlayerMovement : MonoBehaviour
         currentAnim = name;
     }
 
-    // Muerte: no tiene tecla. La llamarán los enemigos más adelante.
+    // La empuja (por ejemplo, al pincharse o cuando la golpee un enemigo).
+    // Durante "tiempo" segundos las teclas no la mueven, para que se vea el empujón.
+    public void Empujar(Vector2 velocidad, float tiempo = 0.25f)
+    {
+        if (dead) return;
+        rb.linearVelocity = velocidad;
+        tiempoEmpujada = tiempo;
+        onGround = false;
+    }
+
+    // Muerte: la llama el GestorNivel cuando se queda sin vida.
     public void Die()
     {
         if (dead) return;
         dead = true;
+        tiempoEmpujada = 0f;
         rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
         SetAnimation("Die");
+    }
+
+    // Vuelve a la vida (al reaparecer en el punto de control)
+    public void Revivir()
+    {
+        dead = false;
+        tiempoEmpujada = 0f;
+        currentAnim = null; // para que vuelva a poner la animación desde cero
     }
 
     // Detectar si toca el suelo

@@ -114,12 +114,25 @@ public static class CrearPantallaInicio
         // ---------- Gestor del menú ----------
         var gestorGO = new GameObject("GestorMenu");
         var menu = gestorGO.AddComponent<MenuPrincipal>();
+        menu.escenaTutorial = "Nivel0_Tutorial";
+        menu.niveles = new[] { "Nivel1_Bosque", "Nivel2_Islas" }; // cuando haya más niveles, se añaden aquí en orden
 
         // ---------- Botones principales (pack Buttons) ----------
-        var botonJugar = CrearBotonSprite("BotonJugar", raiz, CargarSprite(BotonVerde), new Vector2(440, 190), new Vector2(0, -140), "JUGAR", 64);
+        //            [   JUGAR   ]          <- la partida de verdad
+        //   Nivel 1 · 0 monedas · 0 gemas   <- progreso guardado
+        //   [ TUTORIAL ]  [  SALIR  ]
+        var botonJugar = CrearBotonSprite("BotonJugar", raiz, CargarSprite(BotonVerde), new Vector2(440, 190), new Vector2(0, -110), "JUGAR", 64);
         UnityEventTools.AddPersistentListener(botonJugar.onClick, menu.Jugar);
 
-        var botonSalir = CrearBotonSprite("BotonSalir", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(0, -330), "SALIR", 52);
+        menu.textoProgreso = CrearTexto("TextoProgreso", raiz, "Nivel 1   ·   0 monedas   ·   0 gemas", 34, Crema);
+        menu.textoProgreso.rectTransform.sizeDelta = new Vector2(1000, 60);
+        menu.textoProgreso.rectTransform.anchoredPosition = new Vector2(0, -235);
+        Borde(menu.textoProgreso.gameObject, MarronOscuro, 3);
+
+        var botonTutorial = CrearBotonSprite("BotonTutorial", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(-190, -370), "TUTORIAL", 48);
+        UnityEventTools.AddPersistentListener(botonTutorial.onClick, menu.JugarTutorial);
+
+        var botonSalir = CrearBotonSprite("BotonSalir", raiz, CargarSprite(BotonAzul), new Vector2(360, 155), new Vector2(190, -370), "SALIR", 52);
         UnityEventTools.AddPersistentListener(botonSalir.onClick, menu.Salir);
 
         // ---------- Botón de ayuda arriba a la derecha (Basic Icons) ----------
@@ -183,7 +196,8 @@ public static class CrearPantallaInicio
             "Muévete con las flechas o con A y D\n" +
             "Salta con la barra espaciadora\n" +
             "(¡pulsa otra vez en el aire para el doble salto!)\n\n" +
-            "Recoge todas las gemas y monedas", 40, Crema);
+            "Recoge todas las gemas y monedas\n" +
+            "¿Es tu primera vez? ¡Prueba el TUTORIAL!", 40, Crema);
         instrucciones.rectTransform.sizeDelta = new Vector2(900, 300);
         instrucciones.rectTransform.anchoredPosition = new Vector2(0, 10);
         instrucciones.fontStyle = FontStyle.Normal;

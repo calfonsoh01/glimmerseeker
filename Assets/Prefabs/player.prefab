@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 5922373644191720752}
   - component: {fileID: 4072302709941666838}
   - component: {fileID: 6168451088601212507}
+  - component: {fileID: 1895895670498439668}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -158,7 +159,7 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.02}
+  m_Offset: {x: 0, y: 0.005}
   m_Size: {x: 0.8, y: 1.05}
   m_Direction: 0
 --- !u!95 &5922373644191720752
@@ -231,3 +232,17 @@ MonoBehaviour:
   - nombre: Esqueleto
     animaciones: {fileID: 22100000, guid: fa64f2e2eb5696442bfa09d657793aef, type: 2}
     retrato: {fileID: 21300000, guid: f8e54d0087182a74cba660478eb83e90, type: 3}
+--- !u!114 &1895895670498439668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2029657524554184477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79a7f5f4c765b5a4d9f9cdd4f8355dbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Salud
+  vidaMaxima: 100
+  tiempoInvulnerable: 1

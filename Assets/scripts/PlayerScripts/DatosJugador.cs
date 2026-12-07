@@ -66,6 +66,15 @@ public static class DatosJugador
         PlayerPrefs.Save();
     }
 
+    // Posición (0, 1, 2...) del primer nivel de la lista que aún no se ha completado.
+    // Si ya están todos completados, devuelve el último.
+    public static int PosicionNivelActual(string[] niveles)
+    {
+        for (int i = 0; i < niveles.Length; i++)
+            if (!NivelCompletado(niveles[i])) return i;
+        return niveles.Length - 1;
+    }
+
     // Para hacer pruebas: empieza de cero
     public static void BorrarTodo()
     {
