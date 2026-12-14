@@ -377,8 +377,8 @@ public static class CrearTienda
     {
         if (!File.Exists(RutaMenu)) return;
         var escena = EditorSceneManager.OpenScene(RutaMenu, OpenSceneMode.Single);
-        var menu = Object.FindFirstObjectByType<MenuPrincipal>();
-        var canvas = Object.FindFirstObjectByType<Canvas>();
+        var menu = Object.FindAnyObjectByType<MenuPrincipal>();
+        var canvas = Object.FindAnyObjectByType<Canvas>();
         if (menu == null || canvas == null || GameObject.Find("BotonTienda") != null) return;
 
         // [TUTORIAL] [TIENDA] [SALIR] en la misma fila

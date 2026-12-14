@@ -398,7 +398,7 @@ public static class CrearNivelTutorial
         if (!File.Exists(RutaMenu)) return;
 
         var escenaMenu = EditorSceneManager.OpenScene(RutaMenu, OpenSceneMode.Single);
-        var menu = Object.FindFirstObjectByType<MenuPrincipal>();
+        var menu = Object.FindAnyObjectByType<MenuPrincipal>();
         if (menu != null)
         {
             menu.escenaTutorial = NombreEscena; // el botón TUTORIAL lleva aquí

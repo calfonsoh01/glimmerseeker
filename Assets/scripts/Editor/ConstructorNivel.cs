@@ -468,7 +468,7 @@ public static class ConstructorNivel
         if (File.Exists(RutaMenu))
         {
             var escenaMenu = EditorSceneManager.OpenScene(RutaMenu, OpenSceneMode.Single);
-            var menu = Object.FindFirstObjectByType<MenuPrincipal>();
+            var menu = Object.FindAnyObjectByType<MenuPrincipal>();
             if (menu != null && !menu.niveles.Contains(nombre))
             {
                 menu.niveles = menu.niveles.Concat(new[] { nombre }).ToArray();

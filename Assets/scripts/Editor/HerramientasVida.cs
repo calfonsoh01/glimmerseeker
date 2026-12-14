@@ -48,7 +48,7 @@ public static class HerramientasVida
             string ruta = AssetDatabase.GUIDToAssetPath(guid);
             var escena = EditorSceneManager.OpenScene(ruta, OpenSceneMode.Single);
 
-            var gestor = Object.FindFirstObjectByType<GestorNivel>();
+            var gestor = Object.FindAnyObjectByType<GestorNivel>();
             if (gestor == null) continue; // no es un nivel
 
             var canvas = GameObject.Find("Interfaz");
@@ -72,7 +72,7 @@ public static class HerramientasVida
             ConstructorInterfaz.Marcador(canvas.transform, gestor);
 
             // Las pócimas que ya estaban puestas en el nivel, con el dibujo nuevo
-            foreach (var pocion in Object.FindObjectsByType<Pocion>(FindObjectsSortMode.None))
+            foreach (var pocion in Object.FindObjectsByType<Pocion>())
             {
                 var sr = pocion.GetComponent<SpriteRenderer>();
                 if (sr == null) continue;

@@ -10,7 +10,10 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cea20b9-8f83-4f8f-85fe-8a30f68dcfde" name="Changes" comment="" />
+    <list default="true" id="9cea20b9-8f83-4f8f-85fe-8a30f68dcfde" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.glimmerseeker/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.glimmerseeker/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/MenuInicio.unity" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

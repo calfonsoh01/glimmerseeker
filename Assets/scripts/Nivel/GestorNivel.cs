@@ -71,7 +71,7 @@ public class GestorNivel : MonoBehaviour
         ActualizarMarcador();
 
         // Si este nivel aún no tiene barra de vida, la ponemos ahora (sin icono)
-        if (FindFirstObjectByType<BarraVida>() == null)
+        if (FindAnyObjectByType<BarraVida>() == null)
         {
             var canvas = GameObject.Find("Interfaz");
             if (canvas != null) BarraVida.Crear(canvas.transform, null);
